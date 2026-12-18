@@ -24,7 +24,7 @@ EDE는 영상 패치의 특징을 환경 프로토타입과 비교해 세 가지
 
 ## 석사학위 논문
 
-[Environmental Robustness and Multi-Cue Adaptive Fusion for Structural Crack Segmentation (PDF)](./thesis.pdf)
+[Environmental Robustness and Multi-Cue Adaptive Fusion for Structural Crack Segmentation (PDF)](./thesis-upload.pdf)
 
 임한비(Hanbi Yim) · 한양대학교 대학원
 
